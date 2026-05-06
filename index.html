@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MFAS | Mental Fatigue Assessment Scale</title>
+    <meta name="description" content="A comprehensive psychological assessment instrument designed to measure cognitive, emotional, behavioural, and performance fatigue.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @media (max-width: 768px) {
+            .hero .container {
+                grid-template-columns: 1fr !important;
+                text-align: center !important;
+            }
+            .hero-image {
+                order: -1;
+                margin-bottom: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">MFAS</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#dimensions">Dimensions</a>
+                <a href="#assessment">Take Assessment</a>
+                <a href="#scoring">Scoring</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container animate" style="display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; text-align: left;">
+            <div>
+                <span class="section-tag">Psychological Instrument</span>
+                <h1>Mental Fatigue Assessment Scale</h1>
+                <p class="lead" style="margin: 0 0 2rem 0;">A Standardized Instrument for Assessing Cognitive, Emotional, Behavioural, and Performance Fatigue.</p>
+                
+                <div class="stats-grid" style="margin-top: 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="stat-card">
+                        <span class="stat-value">60</span>
+                        <span class="stat-label">Items</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">4</span>
+                        <span class="stat-label">Dimensions</span>
+                    </div>
+                </div>
+                <div style="margin-top: 2rem;">
+                    <a href="#assessment" class="btn btn-primary" style="padding: 1rem 2.5rem;">Start Assessment</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/hero.png" alt="MFAS Illustration" style="width: 100%; border-radius: 2rem; box-shadow: var(--shadow-lg); border: 8px solid white;">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="about" class="animate" style="animation-delay: 0.2s;">
+            <div class="card">
+                <span class="section-tag">Section 1 | Aim</span>
+                <h2>Primary Objective</h2>
+                <p>The Mental Fatigue Assessment Scale (MFAS) is designed to assess the level of mental fatigue experienced by individuals in their daily lives. Mental fatigue is a complex, multi-dimensional phenomenon that affects cognitive processing, emotional regulation, daily behaviour, and overall work performance.</p>
+                <h3>Specific Objectives</h3>
+                <ul>
+                    <li>Identify and measure cognitive impairments (memory lapses, attention difficulties).</li>
+                    <li>Evaluate emotional indicators (mood disturbances, irritability).</li>
+                    <li>Assess behavioural manifestations (procrastination, avoidance).</li>
+                    <li>Measure performance-related outcomes (decreased efficiency, productivity).</li>
+                </ul>
+                <p><strong>Target Population:</strong> Adolescents (16+), College students, and Working professionals.</p>
+            </div>
+        </section>
+
+        <section id="dimensions" class="animate" style="animation-delay: 0.3s;">
+            <span class="section-tag">Section 2 | Attributes</span>
+            <h2>Core Dimensions</h2>
+            <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                <div class="card" style="padding: 1.5rem; margin-bottom: 0;">
+                    <h3>Cognitive Failure</h3>
+                    <p style="font-size: 0.875rem;">Problems with focus, memory, and information processing speed. (Items 1–15)</p>
+                </div>
+                <div class="card" style="padding: 1.5rem; margin-bottom: 0;">
+                    <h3>Emotional Fatigue</h3>
+                    <p style="font-size: 0.875rem;">Emotional regulation difficulties, irritability, and loss of motivation. (Items 16–30)</p>
+                </div>
+                <div class="card" style="padding: 1.5rem; margin-bottom: 0;">
+                    <h3>Behavioural Fatigue</h3>
+                    <p style="font-size: 0.875rem;">Observable actions like procrastination and task avoidance. (Items 31–45)</p>
+                </div>
+                <div class="card" style="padding: 1.5rem; margin-bottom: 0;">
+                    <h3>Performance Fatigue</h3>
+                    <p style="font-size: 0.875rem;">Output-related outcomes such as productivity decline and errors. (Items 46–60)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="plan" class="animate" style="animation-delay: 0.4s;">
+            <div class="card">
+                <span class="section-tag">Section 3 | Plan</span>
+                <h2>Test Construction Plan</h2>
+                <table class="data-table">
+                    <tr><th>Content Areas</th><td>Social Media, AI interactions, daily life activities</td></tr>
+                    <tr><th>Number of Items</th><td>60 items total (15 items per dimension)</td></tr>
+                    <tr><th>Type of Questions</th><td>One-liner self-report statements</td></tr>
+                    <tr><th>Difficulty Level</th><td>Easy to Moderate</td></tr>
+                    <tr><th>Scoring</th><td>Sum of all responses (Min: 60 / Max: 300)</td></tr>
+                </table>
+            </div>
+        </section>
+
+        <section id="assessment" class="animate" style="animation-delay: 0.5s;">
+            <span class="section-tag">Section 4 | Assessment</span>
+            <h2>Digital Assessment Tool</h2>
+            <p>Please respond to the following statements based on how you have been feeling recently.</p>
+            
+            <form id="mfas-form" class="assessment-container">
+                <div id="items-container">
+                    <div style="text-align: center; padding: 3rem;">
+                        <p>Loading Assessment Items...</p>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button type="submit" class="btn btn-primary" style="padding: 1rem 3rem; font-size: 1.1rem;">Calculate Result</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="results-section" class="animate">
+            <div class="card result-card" style="padding: 3rem 2rem; border-radius: 2rem;">
+                <span class="section-tag" style="background: rgba(255,255,255,0.2); color: white;">Your Assessment Result</span>
+                <h2 style="color: white; margin-top: 1rem;">Total MFAS Score</h2>
+                <div id="total-score" class="result-score">0</div>
+                <h3 id="fatigue-level" style="color: var(--accent); margin-top: 0; font-size: 2rem;">Calculating...</h3>
+                <p id="fatigue-interpretation" style="max-width: 600px; margin: 1.5rem auto; color: #cbd5e1; font-size: 1.1rem;"></p>
+                
+                <div id="dimension-scores" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; margin-top: 3rem;">
+                    <!-- Dimension scores will be here -->
+                </div>
+
+                <div style="margin-top: 3rem; display: flex; gap: 1rem; justify-content: center;">
+                    <button onclick="window.print()" class="btn" style="background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2);">Download PDF Report</button>
+                    <button onclick="location.reload()" class="btn" style="background: white; color: var(--text);">Retake Test</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="scoring" class="animate">
+            <div class="card">
+                <span class="section-tag">Section 5 & 6 | Psychometrics</span>
+                <h2>Scoring & Interpretation</h2>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Score Range</th>
+                            <th>Fatigue Level</th>
+                            <th>Interpretation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>60 – 140</td><td>Low</td><td>Good mental energy and functioning.</td></tr>
+                        <tr><td>141 – 220</td><td>Moderate</td><td>Occasional fatigue affecting performance.</td></tr>
+                        <tr><td>221 – 300</td><td>High</td><td>Significant fatigue impacting daily life.</td></tr>
+                    </tbody>
+                </table>
+                <h3 style="margin-top: 2rem;">Reliability & Validity</h3>
+                <p>The MFAS demonstrates high internal consistency (Cronbach's Alpha α ≥ 0.80) and strong construct validity verified through Exploratory Factor Analysis (EFA).</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <span class="footer-logo">MFAS</span>
+            <p>Mental Fatigue Assessment Scale (MFAS)</p>
+            <p>A Standardized Psychological Assessment Instrument</p>
+            <div class="copyright">
+                &copy; 2026 Psychological Assessment Lab. Created for Academic Purposes.
+            </div>
+        </div>
+    </footer>
+
+    <div class="progress-container" id="progress-container">
+        <div class="progress-info">
+            <span id="progress-text" style="font-weight: 600; font-size: 0.875rem;">0/60 Items</span>
+        </div>
+        <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progress-fill"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
